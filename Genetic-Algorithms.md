@@ -1,0 +1,13 @@
+In order to develop new behaviours, Munji must be constantly creating new variations of its existing behaviours. Some of these will be closer to the trainer's expectations, others will be less popular.
+
+In order to optimize the match between the trainer's (variable) input and the behaviour that the trainer expects to see, the neural networks must constantly be attempting different decision paths, and these, two will be selected for fitness.
+
+The structure both of the behaviours and the neural networks needs to be designed in a way that allows them to function in harmony with the genetic algorithms that will cause them to mutate. There needs to be a gene pool for every behaviour and a gene pool for every neural network that recognizes the trigger for each behaviour. Let's call the items in the gene pool "organisms".
+
+A training cycle consists of the trainer providing an input, the Munji exhibiting a behaviour, and the trainer providing feedback on the appropriateness of that behaviour. When this cycle is complete, all (or a random subset of) the organisms in the associated gene pools can compete.
+
+If the trainer responded with Like, all the decision filter organisms that would have led to the behaviour that was rewarded are given positive fitness points. Those decision filter organisms that would have predicted a different behaviour will receive negative fitness points. Variants of the behaviour that was exhibited should receive positive scores whose value depends on how closely they resemble the chosen behaviour.
+
+If the trainer responds with Dislike, then it is ambiguous. It could be that the wrong behaviour was triggered, and it could be that behaviour was correct but that this particular variant was less than optimal. Decision filters that predicted the behaviour should receive a negative score; variants of the behaviour that was exhibited should receive a negative score whose value dependso on similarity to the exhibited behaviour. These negative scores should be less than the positive scores associated with a Like, because it is unclear exactly where the blame lies.
+
+Different Munjis can have different algorithms for determining the fitness scores, and the fitness of these algorithms can be tested at a network level. Munjis that receive more Dislike feedback may have disfunctional fitness scoring algorithms. Periodically, these fitness scoring organisms can be mated and the new generation can be disseminated across the network. Those organisms which result in an increase in the ratio of Likes to Dislikes, compared to the previous organism used by the same trainer, will be gain fitness points and be more likely to reproduce and be retained in the fitness algorithm gene pool.
