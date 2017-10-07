@@ -19,5 +19,3 @@ Intelligence, in the human sense, results in unpredictable but emotionally satis
 The aim of the Munji project is to take this extra step: to develop an application that can be creative.
 
 The ultimate purpose of the project is to develop a self-generating programme that can set itself its own goals and then achieve these goals using original means. Major intermediate success points will be reached when the programme starts to generate emergent game-play interactions with end-users, and when it becomes capable of modifying itself.
-
-Without the financial resources of the cutting-edge teams at Google, Microsoft and Amazon, we plan to attract ordinary members of the public to participate in our project, and lend us the computing power of their smartphones, tablets and other devices. And possibly also their financial support.
