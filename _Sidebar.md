@@ -7,5 +7,7 @@
     * [Organisms]()
     * [Fitness]()
     * [Reproduction]()
-  
+* Development
+  * [First Encounter](https://github.com/Munjis/munji/wiki/First-Encounter)
+* [Outcomes](https://github.com/Munjis/munji/wiki/Outcomes)
 
