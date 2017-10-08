@@ -1,6 +1,6 @@
 In order to develop new behaviours, Munji must be constantly creating new variations of its existing behaviours. Some of these will be closer to the trainer's expectations, others will be less popular.
 
-In order to optimize the match between the trainer's (variable) input and the behaviour that the trainer expects to see, the neural networks must constantly be attempting different decision paths, and these, two will be selected for fitness.
+In order to optimize the match between the trainer's (variable) input and the behaviour that the trainer expects to see, the neural networks must constantly be attempting different decision paths, and these, too will be selected for fitness.
 
 The structure both of the behaviours and the neural networks needs to be designed in a way that allows them to function in harmony with the genetic algorithms that will cause them to mutate. There needs to be a gene pool for every behaviour and a gene pool for every neural network that recognizes the trigger for each behaviour. Let's call the items in the gene pool "organisms".
 
