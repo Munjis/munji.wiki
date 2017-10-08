@@ -1,0 +1,5 @@
+The first time you open the web app on your device, you will find a newly-instanciated Munji. This will know nothing about the world. It will have a small set of short, simple behaviours, each with its own gene pool of variants. It will also have a series of simple triggers (again with their own gene pools), designed so that any significant change in input that you make will lead to a change in behaviour, and so that it is easy for you to get the Munji to behave in a predictable way.
+
+The first encounter needs to be intriguing. It needs to encourage you to explore all the ways that you can interact with your device, so that you can discover all the instinctive reactions of your Munji.
+
+Many video games have a 'tutorial mode' at the beginning where you are led through all the controller techniques that you will need to use as you progress through the game. Often the tutorial mode provides you with an introduction to the storyline of the game.
